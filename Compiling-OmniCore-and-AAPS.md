@@ -9,9 +9,9 @@ The example below has been compiled and tried by several people using Android AP
 1. Tools/Android/SDK Manager – under Android 9.0 select ‘Android SDK Platform 28’ – apply changes – wait for that to install
 1. Update platform tools to 28.0.2 and Build tools to 28.0.3
 1. Under Solution Explorer tab on bottom right - double click OmniCore.sln
-1. CTRL+ B to build
+1. CTRL+ Shift + B to build
 1. After successful compilation, right-click Solution OmniCore.sln and select Archive All
-1. Archive Manager will open - click on Distribute button and esleect Ad hoc
+1. Archive Manager will open - click on Distribute button and select Ad hoc
 1. Create Android keystore: set alias, password, name
 1. Select certificate, then Save as to save signed apk to desired folder
 1. Transfer apk to phone
